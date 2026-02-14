@@ -1,0 +1,146 @@
+
+
+
+.input-label {
+    color: white;
+}
+
+.auth-label {
+    color: #1C1C1C;
+}
+
+.auth-label svg {
+    color: #1C1C1C;
+    opacity: 0.4;
+}
+
+
+.AuthInputErr {
+    outline: none;
+    border: 1px solid;
+    border-color: #E31C25;
+    width: 354px;
+    height: 21px;
+}
+
+.InputLabelErr {
+    font-size: 16px;
+    color: #E31C25;
+}
+
+.AuthInput {
+    outline: none;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: 1px solid;
+    border-bottom-color: #E31C25;
+    width: 354px;
+    height: 21px;
+}
+
+.DefaultLabel {
+    font-size: 16px;
+    color: white;
+}
+
+.DefaultInput {
+    outline: none;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: 1px solid;
+    border-bottom-color: #E31C25;
+    background-color: #2C2C2C;
+    width: 204px;
+    height: 21px;
+    color: white;
+}
+
+select {
+    background-color: #2C2C2C;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 1px solid;
+    border-bottom-color: #E31C25;
+    color: white;
+    width: 200px;
+    height: 22px;
+    outline: none;
+}
+
+.selectLabel {
+    color: white;
+}
+
+select option {
+    padding: 0px;
+    color: white
+}
+
+select option:hover {
+    color: red;
+}
+
+.button-style {
+    color: white;
+    height: 34px;
+    width: 104px;
+    background-color: #BB000E;
+    outline: none;
+    border-top: none;
+    border-bottom: none;
+    border-right: none;
+    border-left: none;
+    transition-property: background-color;
+    transition-duration: 750ms;
+}
+
+.button-style:hover {
+    background-color: #E31C25;
+}
+
+.searchbar {
+    width: 535px;
+    height: 30px;
+    background-color: #2C2C2C;
+    color: white;
+    border-radius: 15px;
+    padding-left: 8px;
+}
+
+.searchbar-input {
+    background-color: #2C2C2C;
+    color: white;
+    border-top: none;
+    border-bottom: none;
+    border-right: none;
+    border-left: none;
+    outline: none;
+    padding-left: 15px;
+    width: 480px;
+    padding-top: 5px;
+}
+
+.searchbar-icon{
+    opacity: 0.6;
+    transition-property: opacity;
+    transition-duration: 1s; 
+}
+
+.searchbar:hover .searchbar-icon {
+    opacity: 1;
+}
+
+.searchbar-input::placeholder {
+    color: white;
+    opacity: 0.6;
+}
+
+.searchbar:hover .searchbar-input::placeholder {
+    opacity: 1;
+}
+
+
+

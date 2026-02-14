@@ -1,0 +1,123 @@
+.genre-tag {
+    height: fit-content;
+    width: fit-content;
+    background-color: #222222;
+    color: white;
+    border: 1px solid #E31C25;
+    border-radius: 15px;
+    text-align: center;
+    padding: 5px 12px;
+    list-style-type: none;
+}
+
+.genre-tag.selected-tag {
+    height: fit-content;
+    width: fit-content;
+    background-color: #E31C25;
+    color: white;
+    border: 1px solid #E31C25;
+    border-radius: 15px;
+    padding: 5px 12px;
+    list-style-type: none;
+} 
+
+.filter-container {
+    width: 80vw;
+    height: 180px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.searchbar-and-select{
+    height: 85px;
+    width: 38vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.select-menus{
+    display: flex;
+    justify-content: space-between;
+}
+
+.filter-tags {
+    display: flex;
+    width: 26.35vw;
+    height: 85px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.movie-card {
+    height: 500px;
+    width: 300px;
+    list-style-type: none;
+    background-color: #2c2c2c;
+    filter: drop-shadow(12px 10px 13px #2c2c2c);
+    transition: transform, 500ms;
+}
+
+.movie-card:hover {
+    transform: scale(1.1);
+
+}
+
+.movie-card .movie-image{
+    width: 100%;
+    height: 65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.movie-card .movie-image .icons-bar {
+    display: flex;
+    justify-content: end;
+}
+
+.movie-card .movie-image .icons-bar .icon{
+    width: 20px;
+    height: 20px;
+    color: white;
+    padding: 8px;
+    font-family: "Font Awesome 6 Free";
+    font-weight: 400;
+}
+
+.movie-card .movie-metadata {
+    width: 100%;
+    height: 35%;
+}
+
+.movie-card .movie-image .title-bar {
+    width: 100%;
+    height: 65px;
+    color: white;
+    background-color: #222222;
+    opacity: 0.5;
+    font-size: 24px;
+    padding-top: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    box-sizing: border-box;
+}
+
+.movie-card .movie-metadata .movie-synopsis{
+    width: 100%;
+    height: 50%;
+    color: white;
+    box-sizing: border-box;
+    padding-left: 8px;
+    padding-top: 6px;
+    font-size: 12px;
+}
+
+.movie-card .movie-metadata .movie-tags{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+
